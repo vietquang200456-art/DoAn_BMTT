@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "DoAn_BMTT/1.0.0": {
+        "runtime": {
+          "DoAn_BMTT.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DoAn_BMTT/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
